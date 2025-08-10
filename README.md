@@ -5,6 +5,8 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=elias-sirak369" alt="elias-sirak369" /></a> </p>
 
+- 🌱 I’m currently learning **React,Node JS,Full Stack**
+
 - 📫 How to reach me **eliassirak917@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
